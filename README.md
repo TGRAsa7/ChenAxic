@@ -20,23 +20,6 @@
 
 ---
 
-## 📸 应用截图
-
-<p>
-  <img src="assets/screenshots/home.jpg" width="32%"/>
-  <img src="assets/screenshots/tools.jpg" width="32%"/>
-  <img src="assets/screenshots/qdl_qfil.jpg" width="32%"/>
-</p>
-<p>
-  <img src="assets/screenshots/qdl_partitions.jpg" width="32%"/>
-  <img src="assets/screenshots/qdl_log.jpg" width="32%"/>
-  <img src="assets/screenshots/detect_9008.jpg" width="32%"/>
-</p>
-<p>
-  <img src="assets/screenshots/detect_fastboot.jpg" width="32%"/>
-</p>
-
----
 
 ## 🛠️ 主要功能
 
