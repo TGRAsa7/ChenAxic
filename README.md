@@ -1,7 +1,5 @@
 # <img src="assets/logo.jpg" width="40" align="top"/> ChenAxic — Android 线刷 / 刷机工具
 [![简体中文](https://img.shields.io/badge/语言-简体中文-brightgreen)](./README.md) [![English](https://img.shields.io/badge/语言-English-blue)](./README_EN.md)
-
-[官方网站](https://tgrasa7.github.io/)
 基于 **Jetpack Compose + MIUIX（HyperOS 风格）** 的 Android 刷机工具，支持 **Fastboot / ADB / 9008 (EDL)** 多种模式。
 ## ⚠️ 不开源声明
 > 本项目为**闭源软件**，禁止反编译、衍生开发或任何商业用途。
@@ -66,5 +64,6 @@
 
 ---
 ## 🌐 相关
+- [官方网站](https://tgrasa7.github.io/)
 - [Jetpack Compose 官方文档](https://developer.android.com/jetpack/compose)
 - [MIUIX - HyperOS Compose 组件库](https://github.com/miuix-kotlin-multiplatform/miuix)
