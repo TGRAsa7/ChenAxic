@@ -1,5 +1,7 @@
 # <img src="assets/logo.jpg" width="40" align="top"/> ChenAxic — Android Flashing Tool
 [![简体中文](https://img.shields.io/badge/Language-中文-blue)](./README.md) [![English](https://img.shields.io/badge/Language-English-brightgreen)](./README_EN.md)
+
+[Official Website](https://tgrasa7.github.io/)
 An Android flashing tool built on **Jetpack Compose + MIUIX (HyperOS style)**, supporting **Fastboot / ADB / 9008 (EDL)** modes.
 ## ⚠️ Closed-Source Notice
 > This project is **closed-source**. Decompilation, derivative works, and commercial use are strictly prohibited.
