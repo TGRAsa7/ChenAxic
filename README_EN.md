@@ -36,6 +36,7 @@ An Android flashing tool built on **Jetpack Compose + MIUIX (HyperOS style)**, s
 - **A/B slots** — read the active slot and switch slots
 - **Protection** — skip userdata / persist / ocdt, protect LUN5
 - **Run options** — storage type (UFS / eMMC / NAND / NVMe / SPI NOR), debug mode, GPT spoofing
+- **Restore GPT (debug)** — flash the official GPT to repair a damaged partition table (testing, UFS only)
 
 ### Tools
 #### File handling
@@ -50,12 +51,14 @@ An Android flashing tool built on **Jetpack Compose + MIUIX (HyperOS style)**, s
 - **Screen mirroring** — project the device screen to this phone via ADB
 - **Xiaomi unlock** — official Bootloader unlock
 - **Quick links** — common flashing resources and ROM download links
+- **Flash Storage** — read UFS / eMMC storage information with a loader file (Xiaomi devices should use a factory loader such as xbl_s_devprg_ns.melf)
 - **Built-in terminal**
 
 ### Personalization
 - Multi-language (简体中文 / 繁體中文 / English)
 - Theme settings (key color / Monet color, light / dark mode, pure black background, page scale, gestures)
 - Blur effect (top bar and bottom bar)
+- App wallpaper, background wallpaper blur, and card/option opacity adjustment
 - Device sound style (Ubuntu / Windows)
 - Keep-alive, automatic update check
 ---
